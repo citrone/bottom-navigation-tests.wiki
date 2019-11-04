@@ -9,3 +9,5 @@ In this wiki the whole process of creating the application will be described. Th
 [Have only two panes](https://github.com/citrone/bottom-navigation-tests/wiki/Modify-the-project-to-have-only-two-panes)
 
 [Change data binding](https://github.com/citrone/bottom-navigation-tests/wiki/Change-data-binding)
+
+[Add menus on the AppBar](https://github.com/citrone/bottom-navigation-tests/wiki/Add-menus-on-the-AppBar)
