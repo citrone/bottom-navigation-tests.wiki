@@ -20,4 +20,23 @@ override fun onCreateOptionsMenu(menu: Menu?): Boolean {
 }
 ```
 
-##### Hide the `Categories` menu when on `Categories` fragment
+##### Show the `Categories` menu when on `Categories` fragment
+* override the `onCreateOptionsMenu` function in the fragment and set the option to visible
+```kotlin
+override fun onCreateOptionsMenu(menu: Menu, inflater: MenuInflater) {
+    menu.findItem(R.id.main_menu_categories).setVisible(true)
+}
+```
+* in order the `onCreateOptionsMenu` to work in a fragment, in `onCreateView` one must tell the system that the fragment has options menu:
+```kotlin
+...
+val binding: FragmentDashboardBinding = DataBindingUtil.inflate(
+            inflater, R.layout.fragment_dashboard, container, false)
+        binding.dashboardViewModel = dashboardViewModel
+
+        setHasOptionsMenu(true)
+...
+        return binding.root
+```
+
+The rest of the code is like in the Menu Tests project
