@@ -112,8 +112,10 @@ Content of this file should be replaced with:
 </layout>
 ```
 
-** Note 1: ** In the layout files I have surrounded the constraint layout with a simple layout tag in order to be able to add `<data>` and `<varible>` tags. These cannot be added but inside of the `<layout>`.
-** Note 2: ** In the layout files, I set the text property of the text views to `@{xxxViewModel.text}`. This binds the text view to the view model's data directly.
-** Note 3 ** In the view models I use bindings to inflate the layout and connected the layout elements with the view model.
+**Note 1:** In the layout files I have surrounded the constraint layout with a simple layout tag in order to be able to add `<data>` and `<varible>` tags. These cannot be added but inside of the `<layout>`.
+
+**Note 2:** In the layout files, I set the text property of the text views to `@{xxxViewModel.text}`. This binds the text view to the view model's data directly.
+
+**Note 3:** In the view models I use bindings to inflate the layout and connected the layout elements with the view model.
 
 Code is now shorter and simpler.
